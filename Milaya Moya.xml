@@ -2895,6 +2895,10 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>2</staff>
         <beam number="1">end</beam>
       </note>
+      <barline location="left">
+        <bar-style>heavy-light</bar-style>
+        <repeat direction="forward"/>
+      </barline>
     </measure>
     <measure number="18">
       <note>
@@ -3942,6 +3946,10 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>2</staff>
         <beam number="1">end</beam>
       </note>
+      <barline location="right">
+        <bar-style>light-heavy</bar-style>
+        <repeat direction="backward"/>
+      </barline>
     </measure>
     <measure number="25">
       <note>
@@ -4175,33 +4183,32 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>C</step>
           <octave>6</octave>
         </pitch>
-        <duration>8</duration>
+        <duration>16</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">begin</beam>
       </note>
       <note>
         <pitch>
-          <step>B</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>4</duration>
-        <voice>1</voice>
-        <type>16th</type>
-        <stem>down</stem>
-        <staff>1</staff>
-        <beam number="1">continue</beam>
-      </note>
-      <note>
-        <pitch>
           <step>C</step>
           <octave>6</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -4211,9 +4218,9 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>B</step>
           <octave>5</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -4223,9 +4230,9 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>A</step>
           <octave>5</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">end</beam>
@@ -4871,33 +4878,32 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>E</step>
           <octave>6</octave>
         </pitch>
-        <duration>8</duration>
+        <duration>16</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">begin</beam>
       </note>
       <note>
         <pitch>
-          <step>D</step>
-          <octave>6</octave>
-        </pitch>
-        <duration>4</duration>
-        <voice>1</voice>
-        <type>16th</type>
-        <stem>down</stem>
-        <staff>1</staff>
-        <beam number="1">continue</beam>
-      </note>
-      <note>
-        <pitch>
           <step>E</step>
           <octave>6</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -4907,9 +4913,9 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>D</step>
           <octave>6</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -4919,9 +4925,9 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>C</step>
           <octave>6</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">end</beam>
@@ -5570,33 +5576,32 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>D</step>
           <octave>6</octave>
         </pitch>
-        <duration>8</duration>
+        <duration>16</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>quarter</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">begin</beam>
       </note>
       <note>
         <pitch>
-          <step>C</step>
-          <octave>6</octave>
-        </pitch>
-        <duration>4</duration>
-        <voice>1</voice>
-        <type>16th</type>
-        <stem>down</stem>
-        <staff>1</staff>
-        <beam number="1">continue</beam>
-      </note>
-      <note>
-        <pitch>
           <step>D</step>
           <octave>6</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -5606,9 +5611,9 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>C</step>
           <octave>6</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -5618,9 +5623,9 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>B</step>
           <octave>5</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">end</beam>
@@ -5752,19 +5757,38 @@ Arrangement by Mikhail Zyuzin</creator>
           <octave>5</octave>
         </pitch>
         <duration>32</duration>
+        <tie type="start"/>
         <voice>1</voice>
         <type>half</type>
         <stem>down</stem>
         <staff>1</staff>
+        <notations>
+          <tied type="start" orientation="over"/>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>8</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <notations>
+          <tied type="stop"/>
+        </notations>
       </note>
       <note>
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">begin</beam>
@@ -5774,9 +5798,9 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>A</step>
           <octave>5</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -5786,9 +5810,9 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>G</step>
           <octave>5</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -5798,9 +5822,9 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>A</step>
           <octave>5</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">end</beam>
@@ -6299,9 +6323,21 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>E</step>
           <octave>5</octave>
         </pitch>
-        <duration>8</duration>
+        <duration>4</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>16th</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">end</beam>
@@ -6333,6 +6369,7 @@ Arrangement by Mikhail Zyuzin</creator>
       <note>
         <pitch>
           <step>F</step>
+          <alter>1</alter>
           <octave>5</octave>
         </pitch>
         <duration>4</duration>
@@ -6358,6 +6395,7 @@ Arrangement by Mikhail Zyuzin</creator>
       <note>
         <pitch>
           <step>G</step>
+          <alter>1</alter>
           <octave>5</octave>
         </pitch>
         <duration>4</duration>
@@ -6834,9 +6872,21 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>C</step>
           <octave>6</octave>
         </pitch>
-        <duration>8</duration>
+        <duration>4</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>16th</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">end</beam>
@@ -6846,12 +6896,24 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>A</step>
           <octave>5</octave>
         </pitch>
-        <duration>8</duration>
+        <duration>4</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">begin</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
       </note>
       <note>
         <pitch>
@@ -7017,6 +7079,10 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>2</staff>
         <beam number="1">end</beam>
       </note>
+      <barline location="left">
+        <bar-style>heavy-light</bar-style>
+        <repeat direction="forward"/>
+      </barline>
     </measure>
     <measure number="42">
       <note>
@@ -7190,9 +7256,21 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>B</step>
           <octave>5</octave>
         </pitch>
-        <duration>8</duration>
+        <duration>4</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>16th</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">end</beam>
@@ -7202,12 +7280,24 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>A</step>
           <octave>5</octave>
         </pitch>
-        <duration>8</duration>
+        <duration>4</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">begin</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
       </note>
       <note>
         <pitch>
@@ -7564,9 +7654,21 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>B</step>
           <octave>5</octave>
         </pitch>
-        <duration>8</duration>
+        <duration>4</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>16th</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">end</beam>
@@ -7576,12 +7678,24 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>A</step>
           <octave>5</octave>
         </pitch>
-        <duration>8</duration>
+        <duration>4</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">begin</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
       </note>
       <note>
         <pitch>
@@ -7920,9 +8034,21 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>E</step>
           <octave>5</octave>
         </pitch>
-        <duration>8</duration>
+        <duration>4</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>16th</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">end</beam>
@@ -7954,6 +8080,7 @@ Arrangement by Mikhail Zyuzin</creator>
       <note>
         <pitch>
           <step>F</step>
+          <alter>1</alter>
           <octave>5</octave>
         </pitch>
         <duration>4</duration>
@@ -7979,6 +8106,7 @@ Arrangement by Mikhail Zyuzin</creator>
       <note>
         <pitch>
           <step>G</step>
+          <alter>1</alter>
           <octave>5</octave>
         </pitch>
         <duration>4</duration>
@@ -8268,6 +8396,10 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>2</staff>
         <beam number="1">end</beam>
       </note>
+      <barline location="right">
+        <bar-style>light-heavy</bar-style>
+        <repeat direction="backward"/>
+      </barline>
     </measure>
     <measure number="49">
       <note>
@@ -8609,9 +8741,9 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>C</step>
           <octave>6</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">begin</beam>
@@ -8621,21 +8753,9 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>D</step>
           <octave>6</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
-        <stem>down</stem>
-        <staff>1</staff>
-        <beam number="1">continue</beam>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>4</duration>
-        <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -8645,9 +8765,21 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>C</step>
           <octave>6</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -8657,9 +8789,81 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>B</step>
           <octave>5</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>32nd</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>32nd</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>32nd</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>32nd</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>32nd</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -8669,9 +8873,9 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>A</step>
           <octave>5</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">end</beam>
@@ -9425,9 +9629,9 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>E</step>
           <octave>6</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">begin</beam>
@@ -9437,21 +9641,9 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>F</step>
           <octave>6</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
-        <stem>down</stem>
-        <staff>1</staff>
-        <beam number="1">continue</beam>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>6</octave>
-        </pitch>
-        <duration>4</duration>
-        <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -9461,9 +9653,21 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>E</step>
           <octave>6</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -9473,9 +9677,81 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>D</step>
           <octave>6</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>32nd</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>32nd</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>32nd</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>32nd</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>32nd</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -9485,9 +9761,9 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>C</step>
           <octave>6</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">end</beam>
@@ -10244,9 +10520,9 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>D</step>
           <octave>6</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">begin</beam>
@@ -10256,21 +10532,9 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>E</step>
           <octave>6</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
-        <stem>down</stem>
-        <staff>1</staff>
-        <beam number="1">continue</beam>
-      </note>
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>6</octave>
-        </pitch>
-        <duration>4</duration>
-        <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -10280,9 +10544,21 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>D</step>
           <octave>6</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -10292,9 +10568,81 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>C</step>
           <octave>6</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>32nd</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>32nd</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>32nd</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>32nd</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>32nd</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -10304,9 +10652,9 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>B</step>
           <octave>5</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">end</beam>
@@ -10438,19 +10786,38 @@ Arrangement by Mikhail Zyuzin</creator>
           <octave>5</octave>
         </pitch>
         <duration>32</duration>
+        <tie type="start"/>
         <voice>1</voice>
         <type>half</type>
         <stem>down</stem>
         <staff>1</staff>
+        <notations>
+          <tied type="start" orientation="over"/>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>8</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <notations>
+          <tied type="stop"/>
+        </notations>
       </note>
       <note>
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">begin</beam>
@@ -10460,9 +10827,9 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>A</step>
           <octave>5</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -10472,9 +10839,9 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>G</step>
           <octave>5</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -10484,9 +10851,9 @@ Arrangement by Mikhail Zyuzin</creator>
           <step>A</step>
           <octave>5</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">end</beam>
@@ -11603,18 +11970,6 @@ Arrangement by Mikhail Zyuzin</creator>
       </note>
       <note>
         <pitch>
-          <step>E</step>
-          <octave>6</octave>
-        </pitch>
-        <duration>4</duration>
-        <voice>1</voice>
-        <type>16th</type>
-        <stem>down</stem>
-        <staff>1</staff>
-        <beam number="1">continue</beam>
-      </note>
-      <note>
-        <pitch>
           <step>C</step>
           <octave>6</octave>
         </pitch>
@@ -11640,6 +11995,18 @@ Arrangement by Mikhail Zyuzin</creator>
       <note>
         <pitch>
           <step>C</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
           <octave>6</octave>
         </pitch>
         <duration>4</duration>
@@ -11837,6 +12204,10 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>2</staff>
         <beam number="1">end</beam>
       </note>
+      <barline location="left">
+        <bar-style>heavy-light</bar-style>
+        <repeat direction="forward"/>
+      </barline>
     </measure>
     <measure number="66">
       <note>
@@ -11995,18 +12366,6 @@ Arrangement by Mikhail Zyuzin</creator>
       </note>
       <note>
         <pitch>
-          <step>D</step>
-          <octave>6</octave>
-        </pitch>
-        <duration>4</duration>
-        <voice>1</voice>
-        <type>16th</type>
-        <stem>down</stem>
-        <staff>1</staff>
-        <beam number="1">continue</beam>
-      </note>
-      <note>
-        <pitch>
           <step>B</step>
           <octave>5</octave>
         </pitch>
@@ -12033,6 +12392,18 @@ Arrangement by Mikhail Zyuzin</creator>
         <pitch>
           <step>B</step>
           <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>6</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -12405,18 +12776,6 @@ Arrangement by Mikhail Zyuzin</creator>
       </note>
       <note>
         <pitch>
-          <step>C</step>
-          <octave>6</octave>
-        </pitch>
-        <duration>4</duration>
-        <voice>1</voice>
-        <type>16th</type>
-        <stem>down</stem>
-        <staff>1</staff>
-        <beam number="1">continue</beam>
-      </note>
-      <note>
-        <pitch>
           <step>B</step>
           <octave>5</octave>
         </pitch>
@@ -12443,6 +12802,18 @@ Arrangement by Mikhail Zyuzin</creator>
         <pitch>
           <step>B</step>
           <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>6</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -13186,6 +13557,10 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>2</staff>
         <beam number="1">end</beam>
       </note>
+      <barline location="right">
+        <bar-style>light-heavy</bar-style>
+        <repeat direction="backward"/>
+      </barline>
     </measure>
     <measure number="73">
       <note>
@@ -13848,8 +14223,8 @@ Arrangement by Mikhail Zyuzin</creator>
       </note>
       <note>
         <pitch>
-          <step>A</step>
-          <octave>5</octave>
+          <step>C</step>
+          <octave>6</octave>
         </pitch>
         <duration>2</duration>
         <voice>1</voice>
@@ -15220,7 +15595,7 @@ Arrangement by Mikhail Zyuzin</creator>
       </note>
       <note>
         <pitch>
-          <step>C</step>
+          <step>E</step>
           <octave>6</octave>
         </pitch>
         <duration>2</duration>
@@ -16595,8 +16970,8 @@ Arrangement by Mikhail Zyuzin</creator>
       </note>
       <note>
         <pitch>
-          <step>B</step>
-          <octave>5</octave>
+          <step>D</step>
+          <octave>6</octave>
         </pitch>
         <duration>2</duration>
         <voice>1</voice>
@@ -19088,6 +19463,10 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>2</staff>
         <beam number="1">end</beam>
       </note>
+      <barline location="left">
+        <bar-style>heavy-light</bar-style>
+        <repeat direction="forward"/>
+      </barline>
     </measure>
     <measure number="90">
       <note>
@@ -20873,6 +21252,10 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>2</staff>
         <beam number="1">end</beam>
       </note>
+      <barline location="right">
+        <bar-style>light-heavy</bar-style>
+        <repeat direction="backward"/>
+      </barline>
     </measure>
     <measure number="97">
       <note>
