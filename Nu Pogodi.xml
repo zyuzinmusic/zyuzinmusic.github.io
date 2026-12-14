@@ -141,6 +141,10 @@ Edited by Mikhail Zyuzin</creator>
       </note>
     </measure>
     <measure number="1">
+      <barline location="left">
+        <bar-style>heavy-light</bar-style>
+        <repeat direction="forward"></repeat>
+      </barline>
       <note>
         <pitch>
           <step>F</step>
@@ -5169,18 +5173,21 @@ Edited by Mikhail Zyuzin</creator>
         <staff>2</staff>
         <beam number="1">end</beam>
       </note>
+      <barline location="right">
+        <bar-style>light-heavy</bar-style>
+        <repeat direction="backward"></repeat>
+      </barline>
     </measure>
     <measure number="17">
+
       <note>
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>1</duration>
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">begin</beam>
@@ -5188,6 +5195,19 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>A</step>
           <alter>-1</alter>
           <octave>5</octave>
@@ -5195,7 +5215,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>1</duration>
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>1</staff>
       </note>
@@ -5214,6 +5233,18 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>E</step>
           <alter>-1</alter>
           <octave>6</octave>
@@ -5224,16 +5255,15 @@ Edited by Mikhail Zyuzin</creator>
         <stem>down</stem>
         <staff>1</staff>
       </note>
+
       <note>
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>1</duration>
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -5241,6 +5271,19 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>A</step>
           <alter>-1</alter>
           <octave>5</octave>
@@ -5248,7 +5291,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>1</duration>
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>1</staff>
       </note>
@@ -5267,6 +5309,18 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>E</step>
           <alter>-1</alter>
           <octave>6</octave>
@@ -5277,16 +5331,15 @@ Edited by Mikhail Zyuzin</creator>
         <stem>down</stem>
         <staff>1</staff>
       </note>
+
       <note>
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>1</duration>
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -5294,6 +5347,19 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>A</step>
           <alter>-1</alter>
           <octave>5</octave>
@@ -5301,7 +5367,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>1</duration>
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>1</staff>
       </note>
@@ -5320,6 +5385,18 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>E</step>
           <alter>-1</alter>
           <octave>6</octave>
@@ -5330,16 +5407,15 @@ Edited by Mikhail Zyuzin</creator>
         <stem>down</stem>
         <staff>1</staff>
       </note>
+
       <note>
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>1</duration>
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -5347,6 +5423,19 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>A</step>
           <alter>-1</alter>
           <octave>5</octave>
@@ -5354,7 +5443,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>1</duration>
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>1</staff>
       </note>
@@ -5373,6 +5461,18 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>E</step>
           <alter>-1</alter>
           <octave>6</octave>
@@ -5383,16 +5483,15 @@ Edited by Mikhail Zyuzin</creator>
         <stem>down</stem>
         <staff>1</staff>
       </note>
+
       <note>
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>1</duration>
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -5400,6 +5499,19 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>A</step>
           <alter>-1</alter>
           <octave>5</octave>
@@ -5407,7 +5519,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>1</duration>
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>1</staff>
       </note>
@@ -5426,6 +5537,18 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>E</step>
           <alter>-1</alter>
           <octave>6</octave>
@@ -5436,16 +5559,15 @@ Edited by Mikhail Zyuzin</creator>
         <stem>down</stem>
         <staff>1</staff>
       </note>
+
       <note>
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>1</duration>
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -5453,6 +5575,19 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>A</step>
           <alter>-1</alter>
           <octave>5</octave>
@@ -5460,7 +5595,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>1</duration>
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>1</staff>
       </note>
@@ -5479,6 +5613,18 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>E</step>
           <alter>-1</alter>
           <octave>6</octave>
@@ -5489,16 +5635,15 @@ Edited by Mikhail Zyuzin</creator>
         <stem>down</stem>
         <staff>1</staff>
       </note>
+
       <note>
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>1</duration>
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -5506,6 +5651,19 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>A</step>
           <alter>-1</alter>
           <octave>5</octave>
@@ -5513,7 +5671,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>1</duration>
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>1</staff>
       </note>
@@ -5532,6 +5689,18 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>E</step>
           <alter>-1</alter>
           <octave>6</octave>
@@ -5542,16 +5711,15 @@ Edited by Mikhail Zyuzin</creator>
         <stem>down</stem>
         <staff>1</staff>
       </note>
+
       <note>
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>1</duration>
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -5559,6 +5727,19 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>A</step>
           <alter>-1</alter>
           <octave>5</octave>
@@ -5566,7 +5747,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>1</duration>
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>1</staff>
       </note>
@@ -5585,6 +5765,18 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>E</step>
           <alter>-1</alter>
           <octave>6</octave>
@@ -5595,16 +5787,15 @@ Edited by Mikhail Zyuzin</creator>
         <stem>down</stem>
         <staff>1</staff>
       </note>
+
       <note>
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>1</duration>
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -5612,6 +5803,19 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>A</step>
           <alter>-1</alter>
           <octave>5</octave>
@@ -5619,7 +5823,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>1</duration>
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>1</staff>
       </note>
@@ -5638,6 +5841,18 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>E</step>
           <alter>-1</alter>
           <octave>6</octave>
@@ -5648,16 +5863,15 @@ Edited by Mikhail Zyuzin</creator>
         <stem>down</stem>
         <staff>1</staff>
       </note>
+
       <note>
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>1</duration>
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -5665,6 +5879,19 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>A</step>
           <alter>-1</alter>
           <octave>5</octave>
@@ -5672,7 +5899,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>1</duration>
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>1</staff>
       </note>
@@ -5691,6 +5917,18 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>E</step>
           <alter>-1</alter>
           <octave>6</octave>
@@ -5701,16 +5939,15 @@ Edited by Mikhail Zyuzin</creator>
         <stem>down</stem>
         <staff>1</staff>
       </note>
+
       <note>
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>1</duration>
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">continue</beam>
@@ -5718,6 +5955,19 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>A</step>
           <alter>-1</alter>
           <octave>5</octave>
@@ -5725,7 +5975,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>1</duration>
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>1</staff>
       </note>
@@ -5744,6 +5993,18 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>E</step>
           <alter>-1</alter>
           <octave>6</octave>
@@ -5754,16 +6015,15 @@ Edited by Mikhail Zyuzin</creator>
         <stem>down</stem>
         <staff>1</staff>
       </note>
+
       <note>
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>1</duration>
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">end</beam>
@@ -5771,6 +6031,19 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>A</step>
           <alter>-1</alter>
           <octave>5</octave>
@@ -5778,7 +6051,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>1</duration>
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>1</staff>
       </note>
@@ -5786,6 +6058,18 @@ Edited by Mikhail Zyuzin</creator>
         <chord/>
         <pitch>
           <step>C</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>1</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
+          <step>D</step>
           <octave>6</octave>
         </pitch>
         <duration>1</duration>
@@ -5807,6 +6091,7 @@ Edited by Mikhail Zyuzin</creator>
         <stem>down</stem>
         <staff>1</staff>
       </note>
+
       <note>
         <pitch>
           <step>E</step>
@@ -5864,10 +6149,11 @@ Edited by Mikhail Zyuzin</creator>
       <backup>
         <duration>16</duration>
       </backup>
+
       <note>
         <pitch>
-          <step>C</step>
-          <octave>3</octave>
+          <step>A</step>
+          <octave>2</octave>
         </pitch>
         <duration>1</duration>
         <voice>5</voice>
@@ -5879,6 +6165,18 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>5</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>E</step>
           <octave>3</octave>
         </pitch>
@@ -5900,10 +6198,11 @@ Edited by Mikhail Zyuzin</creator>
         <stem>down</stem>
         <staff>2</staff>
       </note>
+
       <note>
         <pitch>
-          <step>C</step>
-          <octave>3</octave>
+          <step>A</step>
+          <octave>2</octave>
         </pitch>
         <duration>1</duration>
         <voice>5</voice>
@@ -5915,6 +6214,18 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>5</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>E</step>
           <octave>3</octave>
         </pitch>
@@ -5936,10 +6247,11 @@ Edited by Mikhail Zyuzin</creator>
         <stem>down</stem>
         <staff>2</staff>
       </note>
+
       <note>
         <pitch>
-          <step>C</step>
-          <octave>3</octave>
+          <step>A</step>
+          <octave>2</octave>
         </pitch>
         <duration>1</duration>
         <voice>5</voice>
@@ -5951,6 +6263,18 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>5</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>E</step>
           <octave>3</octave>
         </pitch>
@@ -5972,10 +6296,11 @@ Edited by Mikhail Zyuzin</creator>
         <stem>down</stem>
         <staff>2</staff>
       </note>
+
       <note>
         <pitch>
-          <step>C</step>
-          <octave>3</octave>
+          <step>A</step>
+          <octave>2</octave>
         </pitch>
         <duration>1</duration>
         <voice>5</voice>
@@ -5987,6 +6312,18 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>5</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>E</step>
           <octave>3</octave>
         </pitch>
@@ -6008,10 +6345,11 @@ Edited by Mikhail Zyuzin</creator>
         <stem>down</stem>
         <staff>2</staff>
       </note>
+
       <note>
         <pitch>
-          <step>C</step>
-          <octave>3</octave>
+          <step>A</step>
+          <octave>2</octave>
         </pitch>
         <duration>1</duration>
         <voice>5</voice>
@@ -6023,6 +6361,18 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>5</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>E</step>
           <octave>3</octave>
         </pitch>
@@ -6044,10 +6394,11 @@ Edited by Mikhail Zyuzin</creator>
         <stem>down</stem>
         <staff>2</staff>
       </note>
+
       <note>
         <pitch>
-          <step>C</step>
-          <octave>3</octave>
+          <step>A</step>
+          <octave>2</octave>
         </pitch>
         <duration>1</duration>
         <voice>5</voice>
@@ -6059,6 +6410,18 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>5</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>E</step>
           <octave>3</octave>
         </pitch>
@@ -6080,10 +6443,11 @@ Edited by Mikhail Zyuzin</creator>
         <stem>down</stem>
         <staff>2</staff>
       </note>
+
       <note>
         <pitch>
-          <step>C</step>
-          <octave>3</octave>
+          <step>A</step>
+          <octave>2</octave>
         </pitch>
         <duration>1</duration>
         <voice>5</voice>
@@ -6095,6 +6459,18 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>5</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>E</step>
           <octave>3</octave>
         </pitch>
@@ -6116,10 +6492,11 @@ Edited by Mikhail Zyuzin</creator>
         <stem>down</stem>
         <staff>2</staff>
       </note>
+
       <note>
         <pitch>
-          <step>C</step>
-          <octave>3</octave>
+          <step>A</step>
+          <octave>2</octave>
         </pitch>
         <duration>1</duration>
         <voice>5</voice>
@@ -6131,6 +6508,18 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>5</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>E</step>
           <octave>3</octave>
         </pitch>
@@ -6152,10 +6541,11 @@ Edited by Mikhail Zyuzin</creator>
         <stem>down</stem>
         <staff>2</staff>
       </note>
+
       <note>
         <pitch>
-          <step>C</step>
-          <octave>3</octave>
+          <step>A</step>
+          <octave>2</octave>
         </pitch>
         <duration>1</duration>
         <voice>5</voice>
@@ -6167,6 +6557,18 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>5</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>E</step>
           <octave>3</octave>
         </pitch>
@@ -6188,10 +6590,11 @@ Edited by Mikhail Zyuzin</creator>
         <stem>down</stem>
         <staff>2</staff>
       </note>
+
       <note>
         <pitch>
-          <step>C</step>
-          <octave>3</octave>
+          <step>A</step>
+          <octave>2</octave>
         </pitch>
         <duration>1</duration>
         <voice>5</voice>
@@ -6203,6 +6606,18 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>5</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>E</step>
           <octave>3</octave>
         </pitch>
@@ -6224,10 +6639,11 @@ Edited by Mikhail Zyuzin</creator>
         <stem>down</stem>
         <staff>2</staff>
       </note>
+
       <note>
         <pitch>
-          <step>C</step>
-          <octave>3</octave>
+          <step>A</step>
+          <octave>2</octave>
         </pitch>
         <duration>1</duration>
         <voice>5</voice>
@@ -6239,6 +6655,18 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>5</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>E</step>
           <octave>3</octave>
         </pitch>
@@ -6260,10 +6688,11 @@ Edited by Mikhail Zyuzin</creator>
         <stem>down</stem>
         <staff>2</staff>
       </note>
+
       <note>
         <pitch>
-          <step>C</step>
-          <octave>3</octave>
+          <step>A</step>
+          <octave>2</octave>
         </pitch>
         <duration>1</duration>
         <voice>5</voice>
@@ -6275,6 +6704,18 @@ Edited by Mikhail Zyuzin</creator>
       <note>
         <chord/>
         <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>5</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <staff>2</staff>
+      </note>
+      <note>
+        <chord/>
+        <pitch>
           <step>E</step>
           <octave>3</octave>
         </pitch>
@@ -6296,6 +6737,7 @@ Edited by Mikhail Zyuzin</creator>
         <stem>down</stem>
         <staff>2</staff>
       </note>
+
       <note>
         <pitch>
           <step>E</step>
@@ -6305,7 +6747,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>2</duration>
         <voice>5</voice>
         <type>eighth</type>
-        <accidental>flat</accidental>
         <stem>up</stem>
         <staff>2</staff>
         <beam number="1">begin</beam>
@@ -6320,7 +6761,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>2</duration>
         <voice>5</voice>
         <type>eighth</type>
-        <accidental>flat</accidental>
         <stem>up</stem>
         <staff>2</staff>
         <beam number="1">begin</beam>
