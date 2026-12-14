@@ -105,7 +105,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -254,7 +254,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -403,7 +403,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -552,7 +552,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -856,7 +856,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
           <slur type="continue" number="1"/>
         </notations>
       </note>
@@ -1009,7 +1009,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -1285,7 +1285,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -1434,7 +1434,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -1583,7 +1583,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -1732,7 +1732,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -2183,7 +2183,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -2476,7 +2476,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -2776,7 +2776,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -3077,7 +3077,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <stem>up</stem>
         <staff>1</staff>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
           <slur type="continue" number="1"/>
         </notations>
       </note>
@@ -3635,7 +3635,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -3807,7 +3807,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <stem>down</stem>
         <staff>1</staff>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -4241,7 +4241,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <stem>up</stem>
         <staff>1</staff>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -4821,7 +4821,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -4970,7 +4970,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -5119,7 +5119,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -5268,7 +5268,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -5572,7 +5572,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
           <slur type="continue" number="1"/>
         </notations>
       </note>
@@ -5725,7 +5725,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -6001,7 +6001,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -6150,7 +6150,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -6299,7 +6299,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -6448,7 +6448,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -6899,7 +6899,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -7192,7 +7192,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -7492,7 +7492,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -7793,7 +7793,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <stem>up</stem>
         <staff>1</staff>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
           <slur type="continue" number="1"/>
         </notations>
       </note>
@@ -8351,7 +8351,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -8523,7 +8523,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <stem>down</stem>
         <staff>1</staff>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
@@ -8957,7 +8957,7 @@ Arrangement by Mikhail Zyuzin</creator>
         <stem>up</stem>
         <staff>1</staff>
         <notations>
-          <slur type="start" number="1"/>
+          <slur type="start" orientation="over" number="1"/>
         </notations>
       </note>
       <note>
