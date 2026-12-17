@@ -1431,6 +1431,7 @@ Edited by Mikhail Zyuzin</creator>
         <type>eighth</type>
         <stem>down</stem>
         <staff>1</staff>
+        <beam number="1">begin</beam>
       </note>
 
       <note>
@@ -1444,6 +1445,7 @@ Edited by Mikhail Zyuzin</creator>
         <type>eighth</type>
         <stem>down</stem>
         <staff>1</staff>
+        <beam number="1">end</beam>
       </note>
 
       <note>
@@ -3421,6 +3423,7 @@ Edited by Mikhail Zyuzin</creator>
         <type>eighth</type>
         <stem>down</stem>
         <staff>1</staff>
+        <beam number="1">begin</beam>
       </note>
 
       <note>
@@ -3434,6 +3437,7 @@ Edited by Mikhail Zyuzin</creator>
         <type>eighth</type>
         <stem>down</stem>
         <staff>1</staff>
+        <beam number="1">end</beam>
       </note>
 
       <note>
@@ -9065,7 +9069,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>4</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">begin</beam>
@@ -13528,7 +13531,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>4</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <accidental>sharp</accidental>
         <stem>up</stem>
         <beam number="1">continue</beam>
         <staff>1</staff>
@@ -13826,7 +13828,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>4</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <accidental>sharp</accidental>
         <stem>down</stem>
         <beam number="1">begin</beam>
         <staff>1</staff>
@@ -13841,7 +13842,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>4</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <accidental>sharp</accidental>
         <stem>down</stem>
         <beam number="1">begin</beam>
         <staff>1</staff>
@@ -13893,7 +13893,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>4</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <accidental>natural</accidental>
         <stem>down</stem>
         <beam number="1">continue</beam>
         <staff>1</staff>
@@ -14632,7 +14631,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>4</duration>
         <voice>5</voice>
         <type>eighth</type>
-        <accidental>flat</accidental>
         <stem>up</stem>
         <staff>2</staff>
         <beam number="1">continue</beam>
@@ -14691,8 +14689,6 @@ Edited by Mikhail Zyuzin</creator>
         <beam number="1">end</beam>
       </note>
 
-
-
       <note>
         <pitch>
           <step>E</step>
@@ -14715,7 +14711,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>4</duration>
         <voice>5</voice>
         <type>eighth</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>2</staff>
         <beam number="1">continue</beam>
@@ -16035,7 +16030,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>4</duration>
         <voice>5</voice>
         <type>eighth</type>
-        <accidental>flat</accidental>
         <stem>up</stem>
         <staff>2</staff>
         <beam number="1">continue</beam>
@@ -16094,8 +16088,6 @@ Edited by Mikhail Zyuzin</creator>
         <beam number="1">end</beam>
       </note>
 
-
-
       <note>
         <pitch>
           <step>E</step>
@@ -16118,7 +16110,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>4</duration>
         <voice>5</voice>
         <type>eighth</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>2</staff>
         <beam number="1">continue</beam>
@@ -17452,7 +17443,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>4</duration>
         <voice>5</voice>
         <type>eighth</type>
-        <accidental>flat</accidental>
         <stem>up</stem>
         <staff>2</staff>
         <beam number="1">continue</beam>
@@ -17511,8 +17501,6 @@ Edited by Mikhail Zyuzin</creator>
         <beam number="1">end</beam>
       </note>
 
-
-
       <note>
         <pitch>
           <step>E</step>
@@ -17535,7 +17523,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>4</duration>
         <voice>5</voice>
         <type>eighth</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>2</staff>
         <beam number="1">continue</beam>
@@ -18834,7 +18821,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>4</duration>
         <voice>5</voice>
         <type>eighth</type>
-        <accidental>flat</accidental>
         <stem>up</stem>
         <staff>2</staff>
         <beam number="1">continue</beam>
@@ -18917,7 +18903,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>4</duration>
         <voice>5</voice>
         <type>eighth</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>2</staff>
         <beam number="1">continue</beam>
@@ -20259,7 +20244,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>4</duration>
         <voice>5</voice>
         <type>eighth</type>
-        <accidental>flat</accidental>
         <stem>up</stem>
         <staff>2</staff>
         <beam number="1">continue</beam>
@@ -20318,8 +20302,6 @@ Edited by Mikhail Zyuzin</creator>
         <beam number="1">end</beam>
       </note>
 
-
-
       <note>
         <pitch>
           <step>E</step>
@@ -20342,7 +20324,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>4</duration>
         <voice>5</voice>
         <type>eighth</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>2</staff>
         <beam number="1">continue</beam>
@@ -20866,7 +20847,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>2</duration>
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">begin</beam>
@@ -21200,7 +21180,6 @@ Edited by Mikhail Zyuzin</creator>
         <duration>4</duration>
         <voice>5</voice>
         <type>eighth</type>
-        <accidental>flat</accidental>
         <stem>up</stem>
         <staff>2</staff>
         <beam number="1">end</beam>
