@@ -49,10 +49,10 @@ Edited by Mikhail Zyuzin</creator>
         <direction-type>
           <metronome>
             <beat-unit>quarter</beat-unit>
-            <per-minute>300.0</per-minute>
+            <per-minute>200.0</per-minute>
           </metronome>
         </direction-type>
-        <sound tempo="300.0"/>
+        <sound tempo="200.0"/>
       </direction>
       <note>
         <rest/>
