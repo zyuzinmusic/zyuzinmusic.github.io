@@ -2143,7 +2143,6 @@ Edited by Mikhail Zyuzin</creator>
         <type>quarter</type>
         <stem>up</stem>
         <staff>1</staff>
-        <tie type="start"/>
       </note>
       <note>
         <pitch>
@@ -2156,7 +2155,6 @@ Edited by Mikhail Zyuzin</creator>
         <type>quarter</type>
         <stem>up</stem>
         <staff>1</staff>
-        <tie type="start"/>
       </note>
 
       <backup>
